@@ -1,7 +1,7 @@
 // Daftar tema dunia bonus mingguan. Setiap minggu generator membuat satu dunia baru dari daftar ini (berurutan, lalu berulang).
 // h = rona warna dasar (0-360) untuk palet petak & bingkai; d = emoji latar; o = 4 sudut papan; t = hiasan bingkai atas;
 // p = warna "tutup" bingkai (gundukan) atau '' ; song = gaya lagu yang sudah ada di game.
-// Hindari emoji benda permainan (🐱🐟🔥💧🪨🛢️🧱🧊🧨🌀🔘🚧😻) supaya pemain tidak bingung.
+// Hindari emoji benda permainan (🐱🐟🔥💧🪨🛢️🧱🧊🧨🌀🔘🚧😻🧶) supaya pemain tidak bingung.
 'use strict';
 module.exports = [
   { n: 'Gurun Pasir', en: 'Desert Dunes', e: '🏜️', h: 40, d: '🌵🐪☀️🦂', o: '🌵🐪🦎☀️', t: '☀️', p: '#f3d28a', song: 'pantai' },
@@ -42,6 +42,6 @@ module.exports = [
   { n: 'Taman Kota', en: 'City Park', e: '🌳', h: 100, d: '🌳🐿️🦆🌼', o: '🌳🐿️🦆🌼', t: '🌼', p: '#93cf6e', song: 'taman' },
   { n: 'Gunung Salju', en: 'Snowy Peaks', e: '🏔️', h: 210, d: '🏔️🐐🌲❄️', o: '🏔️🐐🌲❄️', t: '❄️', p: '#ffffff', song: 'kutub' },
   { n: 'Teluk Lumba-lumba', en: 'Dolphin Bay', e: '🐬', h: 190, d: '🐬🐚🌊⭐', o: '🐬🌊🐚⭐', t: '🌊', p: '#a8e1f5', song: 'pantai' },
-  { n: 'Kafe Kucing', en: 'Cat Café', e: '☕', h: 30, d: '☕🧶🐾🍪', o: '☕🧶🍪🐾', t: '🐾', p: '#e9c49a', song: 'family' },
+  { n: 'Kafe Kucing', en: 'Cat Café', e: '☕', h: 30, d: '☕🧁🐾🍪', o: '☕🧁🍪🐾', t: '🐾', p: '#e9c49a', song: 'family' },
   { n: 'Observatorium', en: 'Observatory', e: '🔭', h: 240, d: '🔭🌙⭐☄️', o: '🔭🌙☄️⭐', t: '⭐', p: '', song: 'night' },
 ];
